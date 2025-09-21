@@ -1,0 +1,122 @@
+[
+  {
+    "player-img": "https://i.ibb.co.com/Q1jBZPQ/Shakib-Al-Hasan.png",
+    "player-name": "Shakib Al Hasan",
+    "player-country": "Bangladesh",
+    "playing-role": "All-rounder",
+    "rating": 5,
+    "batting-style": "Left-handed",
+    "bowling-style": "Slow left-arm orthodox",
+    "price": "$120,000"
+  },
+  {
+    "player-img": "https://i.ibb.co.com/q3fctYDJ/Tamim-Iqbal.jpg",
+    "player-name": "Tamim Iqbal",
+    "player-country": "Bangladesh",
+    "playing-role": "Batsman",
+    "rating": 4.5,
+    "batting-style": "Left-handed",
+    "bowling-style": "Right-arm off break",
+    "price": "$100,000"
+  },
+  {
+    "player-img": "https://i.ibb.co.com/tN347b7/1091.png",
+    "player-name": "Andre Russell",
+    "player-country": "West Indies",
+    "playing-role": "All-rounder",
+    "rating": 5,
+    "batting-style": "Right-handed",
+    "bowling-style": "Right-arm fast-medium",
+    "price": "$110,000"
+  },
+  {
+    "player-img": "https://i.ibb.co.com/23n4mtqb/Mohammad-Rizwan.png",
+    "player-name": "Mohammad Rizwan",
+    "player-country": "Pakistan",
+    "playing-role": "Wicket-keeper batsman",
+    "rating": 4.8,
+    "batting-style": "Right-handed",
+    "bowling-style": "NA",
+    "price": "$95,000"
+  },
+  {
+    "player-img": "https://i.ibb.co.com/1JdJQKdJ/Mustafizur-Rahman.png",
+    "player-name": "Mustafizur Rahman",
+    "player-country": "Bangladesh",
+    "playing-role": "Bowler",
+    "rating": 4.7,
+    "batting-style": "Left-handed",
+    "bowling-style": "Left-arm fast-medium",
+    "price": "$90,000"
+  },
+  {
+    "player-img": "https://example.com/images/player6.jpg",
+    "player-name": "Litton Das",
+    "player-country": "Bangladesh",
+    "playing-role": "Wicket-keeper batsman",
+    "rating": 4.2,
+    "batting-style": "Right-handed",
+    "bowling-style": "NA",
+    "price": "$80,000"
+  },
+  {
+    "player-img": "https://example.com/images/player7.jpg",
+    "player-name": "Dawid Malan",
+    "player-country": "England",
+    "playing-role": "Batsman",
+    "rating": 4.6,
+    "batting-style": "Left-handed",
+    "bowling-style": "Right-arm leg break",
+    "price": "$85,000"
+  },
+  {
+    "player-img": "https://example.com/images/player8.jpg",
+    "player-name": "Mehidy Hasan Miraz",
+    "player-country": "Bangladesh",
+    "playing-role": "All-rounder",
+    "rating": 4.3,
+    "batting-style": "Right-handed",
+    "bowling-style": "Right-arm off break",
+    "price": "$75,000"
+  },
+  {
+    "player-img": "https://example.com/images/player9.jpg",
+    "player-name": "Iftikhar Ahmed",
+    "player-country": "Pakistan",
+    "playing-role": "All-rounder",
+    "rating": 4.4,
+    "batting-style": "Right-handed",
+    "bowling-style": "Right-arm off break",
+    "price": "$70,000"
+  },
+  {
+    "player-img": "https://example.com/images/player10.jpg",
+    "player-name": "Usman Khan",
+    "player-country": "Pakistan",
+    "playing-role": "Batsman",
+    "rating": 4.1,
+    "batting-style": "Right-handed",
+    "bowling-style": "NA",
+    "price": "$65,000"
+  },
+  {
+    "player-img": "https://example.com/images/player11.jpg",
+    "player-name": "Khaled Ahmed",
+    "player-country": "Bangladesh",
+    "playing-role": "Bowler",
+    "rating": 4.0,
+    "batting-style": "Right-handed",
+    "bowling-style": "Right-arm fast-medium",
+    "price": "$60,000"
+  },
+  {
+    "player-img": "https://example.com/images/player12.jpg",
+    "player-name": "Taskin Ahmed",
+    "player-country": "Bangladesh",
+    "playing-role": "Bowler",
+    "rating": 4.5,
+    "batting-style": "Left-handed",
+    "bowling-style": "Right-arm fast",
+    "price": "$85,000"
+  }
+]
