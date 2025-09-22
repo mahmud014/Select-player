@@ -4,7 +4,7 @@ import AvailablePlayers from "./components/AvailablePlayers/AvailablePlayers";
 
 import NavBar from "./components/NavBar/NavBar";
 import SelectedPlayers from "./components/SelectedPlayers/SelectedPlayers";
-import { ToastContainer } from "react-toastify";
+import { toast, ToastContainer } from "react-toastify";
 
 const fetchPlayers = async () => {
   const res = await fetch("/Players.json");
@@ -23,6 +23,7 @@ function App() {
       (player) => player["player-name"] !== removePlayer["player-name"]
     );
     setPurchasePlayer(filterData);
+    toast(`${removePlayer["player-name"]} Removed`);
     setAvailableBalance(availableBalance + playerPrice);
   };
 

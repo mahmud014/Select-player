@@ -26,6 +26,7 @@ const AvailablePlayer = ({
       setAvailableBalance(availableBalance - playerPrice);
     }
     setPurchasePlayer([...purchasePlayer, playerData]);
+    toast(`${playerData["player-name"]} selected!`);
   };
   return (
     <div>
