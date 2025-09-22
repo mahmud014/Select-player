@@ -5,7 +5,7 @@
     "player-country": "Bangladesh",
     "playing-role": "All-rounder",
     "rating": 5,
-    "batting-style": "Left-handed",
+    "batting-style": "Left Handed Bat",
     "bowling-style": "Slow left-arm orthodox",
     "price": "$120,000"
   },
@@ -15,7 +15,7 @@
     "player-country": "Bangladesh",
     "playing-role": "Batsman",
     "rating": 4.5,
-    "batting-style": "Left-handed",
+    "batting-style": "Left Handed Bat",
     "bowling-style": "Right-arm off break",
     "price": "$100,000"
   },
@@ -25,7 +25,7 @@
     "player-country": "West Indies",
     "playing-role": "All-rounder",
     "rating": 5,
-    "batting-style": "Right-handed",
+    "batting-style": "Right Handed Bat",
     "bowling-style": "Right-arm fast-medium",
     "price": "$110,000"
   },
@@ -35,8 +35,8 @@
     "player-country": "Pakistan",
     "playing-role": "Wicket-keeper batsman",
     "rating": 4.8,
-    "batting-style": "Right-handed",
-    "bowling-style": "NA",
+    "batting-style": "Right Handed Bat",
+    "bowling-style": "N/A",
     "price": "$95,000"
   },
   {
@@ -45,77 +45,77 @@
     "player-country": "Bangladesh",
     "playing-role": "Bowler",
     "rating": 4.7,
-    "batting-style": "Left-handed",
+    "batting-style": "Left Handed Bat",
     "bowling-style": "Left-arm fast-medium",
     "price": "$90,000"
   },
   {
-    "player-img": "https://example.com/images/player6.jpg",
+    "player-img": "https://i.ibb.co.com/hFFg4RJr/Litton-Das.png",
     "player-name": "Litton Das",
     "player-country": "Bangladesh",
     "playing-role": "Wicket-keeper batsman",
     "rating": 4.2,
-    "batting-style": "Right-handed",
-    "bowling-style": "NA",
+    "batting-style": "Right Handed Bat",
+    "bowling-style": "N/A",
     "price": "$80,000"
   },
   {
-    "player-img": "https://example.com/images/player7.jpg",
+    "player-img": "https://i.ibb.co.com/vxCNKG3J/Dawid-Malan.png",
     "player-name": "Dawid Malan",
     "player-country": "England",
     "playing-role": "Batsman",
     "rating": 4.6,
-    "batting-style": "Left-handed",
+    "batting-style": "Left Handed Bat",
     "bowling-style": "Right-arm leg break",
     "price": "$85,000"
   },
   {
-    "player-img": "https://example.com/images/player8.jpg",
+    "player-img": "https://i.ibb.co.com/F4vJ0GBR/Mehidy-Hasan-Miraz.webp",
     "player-name": "Mehidy Hasan Miraz",
     "player-country": "Bangladesh",
     "playing-role": "All-rounder",
     "rating": 4.3,
-    "batting-style": "Right-handed",
+    "batting-style": "Right Handed Bat",
     "bowling-style": "Right-arm off break",
     "price": "$75,000"
   },
   {
-    "player-img": "https://example.com/images/player9.jpg",
+    "player-img": "https://i.ibb.co.com/sd04Z9j3/Iftikhar-Ahmed.png",
     "player-name": "Iftikhar Ahmed",
     "player-country": "Pakistan",
     "playing-role": "All-rounder",
     "rating": 4.4,
-    "batting-style": "Right-handed",
+    "batting-style": "Right Handed Bat",
     "bowling-style": "Right-arm off break",
     "price": "$70,000"
   },
   {
-    "player-img": "https://example.com/images/player10.jpg",
+    "player-img": "https://i.ibb.co.com/j9xkjG3S/Usman-Khan.png",
     "player-name": "Usman Khan",
     "player-country": "Pakistan",
     "playing-role": "Batsman",
     "rating": 4.1,
-    "batting-style": "Right-handed",
-    "bowling-style": "NA",
+    "batting-style": "Right Handed Bat",
+    "bowling-style": "N/A",
     "price": "$65,000"
   },
   {
-    "player-img": "https://example.com/images/player11.jpg",
+    "player-img": "https://i.ibb.co.com/QFZ8G60B/Khaled-Ahmed.webp",
     "player-name": "Khaled Ahmed",
     "player-country": "Bangladesh",
     "playing-role": "Bowler",
     "rating": 4.0,
-    "batting-style": "Right-handed",
+    "batting-style": "Right Handed Bat",
     "bowling-style": "Right-arm fast-medium",
     "price": "$60,000"
   },
   {
-    "player-img": "https://example.com/images/player12.jpg",
+    "player-img": "https://i.ibb.co.com/8LDtPVP1/Taskin-Ahmed.png",
     "player-name": "Taskin Ahmed",
     "player-country": "Bangladesh",
     "playing-role": "Bowler",
     "rating": 4.5,
-    "batting-style": "Left-handed",
+    "batting-style": "Left Handed Bat",
     "bowling-style": "Right-arm fast",
     "price": "$85,000"
   }

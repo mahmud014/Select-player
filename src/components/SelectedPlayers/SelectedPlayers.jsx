@@ -1,9 +1,15 @@
 import React from "react";
+import SelectedCard from "../SelectedCard/SelectedCard";
 
-const SelectedPlayers = () => {
+const SelectedPlayers = ({ purchasePlayer, removePlayers }) => {
   return (
-    <div>
-      <h2>selected players</h2>
+    <div className="max-w-[1320px] mx-auto">
+      {purchasePlayer.map((player) => (
+        <SelectedCard
+          removePlayers={removePlayers}
+          player={player}
+        ></SelectedCard>
+      ))}
     </div>
   );
 };
